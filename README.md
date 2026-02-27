@@ -20,3 +20,6 @@ Powered by **Framer Motion**, every task entry and theme switch feels fluid with
 IMAGES:
 <img width="1831" height="906" alt="Screenshot 2026-02-27 132040" src="https://github.com/user-attachments/assets/907932d1-b39d-4ce6-86f2-4e104fba9171" />
 <img width="1828" height="907" alt="Screenshot 2026-02-27 132019" src="https://github.com/user-attachments/assets/6938550c-758a-493f-b700-98d3042f0825" />
+
+Live Demo Netlify link:
+https://productivityapp123.netlify.app
